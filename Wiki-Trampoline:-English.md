@@ -40,3 +40,13 @@ Using the right buttons, you will be able to:
 Congratulations, you can start an instance of it! 
 
 ### Manage Your First Instance
+
+Now that you have registered a ms, let's start one instance. To do so, let's move to *Instance* Section and select you ms inside *Launch Instance* form.
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launch_instance_form.png)
+
+When the ms is selected, the rest of the form will be autocompleted, you only have to click on launch button!
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launched_instance.png)
+
+
