@@ -26,3 +26,5 @@ The first thing you should do to be able to register your first instance is visi
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms_forms.png)
 
 After selecting an option, and filling the proper form, your microservice will appear on the *Microservices Registered* list. Congratulations, you can start an instance of it! 
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms.png)
