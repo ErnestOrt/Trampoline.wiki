@@ -39,4 +39,4 @@ Using the right buttons, you will be able to:
 
 Congratulations, you can start an instance of it! 
 
-### Manage Your First Microservice
+### Manage Your First Instance
