@@ -4,7 +4,7 @@
    * [Register Your First Instance](#register-your-first-instance).
 
 
-## Overview
+## 1. Overview
 
 Welcome to Trampoline.
 
@@ -12,7 +12,7 @@ Are you Admin Spring Boot locally? Are you tired of that set of scripts? Relax, 
 
 The aim is to help during the course of developing an application based on the paradigm of microservices with Spring Boot. How? Easy, thanks to a comfortable interface you can do all your brain can imagine regarding your spring boot instances... well, almost.
 
-## Are You Newbie?
+## 2. Are You Newbie?
 
 Let's start registering a microservice an play with it.
 
