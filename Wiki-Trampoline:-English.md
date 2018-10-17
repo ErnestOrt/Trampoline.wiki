@@ -28,3 +28,10 @@ The first thing you should do to be able to register your first instance is visi
 After selecting an option, and filling the proper form, your microservice will appear on the *Microservices Registered* list. Congratulations, you can start an instance of it! 
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms.png)
+
+Using the right buttons, you will be able to: 
+
+* Copy its information into the File System Registery From, to be able to reduce time on a new registration.
+* Checkout and Pull another branch OR Checkout and Pull another branch and Restart instances.
+* Edit its information
+* Remove it.
