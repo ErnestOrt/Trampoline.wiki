@@ -1,7 +1,8 @@
 ## Table of Contents
 1. [Overview](#overview).
 2. [Are You Newbie?](#are-you-newbie?)
-   * [Register Your First Instance](#register-your-first-instance).
+   * [Register Your First Microservice](#register-your-first-microservice)
+   * [Manage Your First Instance](#manage-your-first-instance)
 
 
 ## 1. Overview
@@ -16,7 +17,7 @@ The aim is to help during the course of developing an application based on the p
 
 Let's start registering a microservice an play with it.
 
-### Register Your First Instance
+### Register Your First Microservice
 
 The first thing you should do to be able to register your first instance is visit *Settings* section. There you will find two options:
 
@@ -25,7 +26,7 @@ The first thing you should do to be able to register your first instance is visi
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms_forms.png)
 
-After selecting an option, and filling the proper form, your microservice will appear on the *Microservices Registered* list. Congratulations, you can start an instance of it! 
+After selecting an option, and filling the proper form, your microservice will appear on the *Microservices Registered* list.
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms.png)
 
@@ -35,3 +36,7 @@ Using the right buttons, you will be able to:
 * Checkout and Pull another branch OR Checkout and Pull another branch and Restart instances.
 * Edit its information
 * Remove it.
+
+Congratulations, you can start an instance of it! 
+
+### Manage Your First Microservice
