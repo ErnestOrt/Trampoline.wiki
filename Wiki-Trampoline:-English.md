@@ -1,3 +1,8 @@
+## Table of Contents
+1. [Overview](#overview)
+2. [Register your first instance](#register-your-first-instance)
+
+
 ## Overview
 
 Welcome to Trampoline.
@@ -6,4 +11,4 @@ Are you Admin Spring Boot locally? Are you tired of that set of scripts? Relax, 
 
 The aim is to help during the course of developing an application based on the paradigm of microservices with Spring Boot. How? Easy, thanks to a comfortable interface you can do all your brain can imagine regarding your spring boot instances... well, almost.
 
-## Set up your first instance
+## Register your first instance
