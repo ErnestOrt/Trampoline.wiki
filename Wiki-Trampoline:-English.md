@@ -1,6 +1,7 @@
 ## Table of Contents
 1. [Overview](#overview)
-2. [Are you newbie?](#are-you-newbie?)
+2. [Are You Newbie?](#are-you-newbie?)
+   2.1 [Register Your First Instance](#register-your-first-instance)
 
 
 ## Overview
@@ -11,15 +12,15 @@ Are you Admin Spring Boot locally? Are you tired of that set of scripts? Relax, 
 
 The aim is to help during the course of developing an application based on the paradigm of microservices with Spring Boot. How? Easy, thanks to a comfortable interface you can do all your brain can imagine regarding your spring boot instances... well, almost.
 
-## Are you newbie?
+## Are You Newbie?
 
 Let's start registering a microservice an play with it.
 
-### Register your first instance
+### Register Your First Instance
 
 The first thing you should do to be able to register your first instance is visit *Settings* section. There you will find two options:
 
-* Register a spring-boot from your file system
-* Register a spring-boot from a Git repository
+* Register a spring-boot **from your file system**
+* Register a spring-boot **from a Git repository**
 
 After selecting an option, and filling the proper form, your microservice will appear on the *Microservices Registered* list. Congratulations, you can start an instance of it! 
