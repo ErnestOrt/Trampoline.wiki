@@ -1,7 +1,7 @@
 ## Table of Contents
 1. [Overview](#overview).
-2. [Are You Newbie?](#are-you-newbie?).
-   2.1 [Register Your First Instance](#register-your-first-instance).
+2. [Are You Newbie?](#are-you-newbie?)
+   * [Register Your First Instance](#register-your-first-instance).
 
 
 ## Overview
