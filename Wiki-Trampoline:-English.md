@@ -19,7 +19,11 @@ Let's start registering a microservice an play with it.
 
 ### Register Your First Microservice
 
-The first thing you should do to be able to register your first instance is visit *Settings* section. There you will find two options:
+The first thing you should do to be able to register your first instance is visit *Settings* section.
+
+If you are going to work with Maven as a build tool, you will have to set Maven Location on *Maven Settings* form.
+
+Then, in order to register you first microservice, you will find two options:
 
 * Register a spring-boot **from your file system**
 * Register a spring-boot **from a Git repository**
