@@ -23,4 +23,6 @@ The first thing you should do to be able to register your first instance is visi
 * Register a spring-boot **from your file system**
 * Register a spring-boot **from a Git repository**
 
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms_forms.png)
+
 After selecting an option, and filling the proper form, your microservice will appear on the *Microservices Registered* list. Congratulations, you can start an instance of it! 
