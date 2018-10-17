@@ -49,4 +49,13 @@ When the ms is selected, the rest of the form will be autocompleted, you only ha
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launched_instance.png)
 
+Automatically, the new instance will appear on *Instance List*. After a while, depending on your pc performance, its status must be deployed. For each instance, you can:
 
+* Check Git info (take a look on ms-examples provided and see gradle and maven plugins used).
+* Check Logs (take a look on ms-examples provided and see spring-boot properties).
+* Check Traces.
+* Check Metrics.
+* Restart it.
+* Kill it.
+
+Well done, now you only need to register as many ms as you may need!
