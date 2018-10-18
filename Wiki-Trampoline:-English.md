@@ -26,6 +26,8 @@ The first thing you should do to be able to register your first instance is visi
 
 If you are going to work with Maven as a build tool, you will have to set Maven Location on *Maven Settings* form.
 
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/maven_form.png)
+
 Then, in order to register you first microservice, you will find two options:
 
 * Register a spring-boot **from your file system**
