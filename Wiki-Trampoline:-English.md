@@ -74,3 +74,28 @@ Well done, now you only need to register as many ms as you may need!
 Now that you had your fist contact with Trampoline, you can move to advanced features!
 
 ### Microservice Groups
+
+Most of times, you will have to start several microservices. Doesn't seems really userfriendly to start them one by one. Here is when *Microservices Groups* come to help you. 
+
+If you go to *Settings* section, you will find a form called *Register Microservices Group*: 
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/groups_form.png)
+
+There you can set a name for your group and select those ms will be included on it. Once you click on *Create Group* button, you will be able to set up launching order and launch delay for each of them.
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/groups_form_detail.png)
+
+For instance, you can use these delays to wait for certain service/resource be ready (it could be a cache or a configuration server).
+
+After this step, you will watch it created on *Microservice Group* list.
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/groups_list.png)
+
+Clicking on each info icon you will remember which microservices has been included and also its delay.
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/groups_list_detail.png)
+
+Now everything is ready to start your group, so move to *Instance* section and you select it on *Launch Group* form!
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launch_group_form.png)
+
