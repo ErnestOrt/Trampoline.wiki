@@ -99,3 +99,29 @@ Now everything is ready to start your group, so move to *Instance* section and y
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launch_group_form.png)
 
+## External Instances
+
+Sometimes, you may need to monitor other instance which is not running locally. If that's your case, you can use this features.
+
+Go to *Settings* section and fill *Register External Instance* form.
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/external_instance_form.png)
+
+You can check all your external instances on the following list:
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/external_instance_list.png)
+
+Now, if you move to *Instances* section and you select it on the *External Instance* form:
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launch_external_instance_form.png) 
+
+You will be able to add it on *Instances List*, there, as long as will be properly set, you will be able to:
+
+* Check Git info (take a look on ms-examples provided and see gradle and maven plugins used).
+* Check Logs (take a look on ms-examples provided and see spring-boot properties).
+* Check Traces.
+* Check Metrics.
+
+Notice that you will not be able to kill or restart it, unless they are running under your localhost ip (127.0.0.1).
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launched_instance.png)
