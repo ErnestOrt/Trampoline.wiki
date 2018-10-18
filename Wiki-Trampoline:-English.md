@@ -1,6 +1,6 @@
 ## Table of Contents
 1. [Overview](#overview).
-2. [Are You Newbie?](#are-you-newbie?)
+2. [I am a Newbie](#i-am-a-newbie)
    * [Register Your First Microservice](#register-your-first-microservice)
    * [Manage Your First Instance](#manage-your-first-instance)
 
@@ -13,7 +13,7 @@ Are you Admin Spring Boot locally? Are you tired of that set of scripts? Relax, 
 
 The aim is to help during the course of developing an application based on the paradigm of microservices with Spring Boot. How? Easy, thanks to a comfortable interface you can do all your brain can imagine regarding your spring boot instances... well, almost.
 
-## 2. Are You Newbie?
+## 2. I am a Newbie
 
 Let's start registering a microservice an play with it.
 
