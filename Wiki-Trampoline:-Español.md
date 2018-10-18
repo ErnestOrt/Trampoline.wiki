@@ -1,12 +1,12 @@
 ## Indice
-1. [Información General] (#información-general)
-2. [Soy Nuevo] (#soy-nuevo)
-   * [Registra tu Primer Microservicio] (#registra-tu-primer-microservicio)
-   * [Administra tu Primera Instancia] (#administra-tu-primera-instancia)
-3. [Características Avanzadas] (#características-avanzadas)
-   * [Grupo de Microservicios] (#grupo-de-microservicios)
-   * [Instancias Externas] (#instancias-externas)
-   * [Conexión GIT] (#conexión-git)
+1. [Información General](#información-general)
+2. [Soy Nuevo](#soy-nuevo)
+   * [Registra tu Primer Microservicio](#registra-tu-primer-microservicio)
+   * [Administra tu Primera Instancia](#administra-tu-primera-instancia)
+3. [Características Avanzadas](#características-avanzadas)
+   * [Grupo de Microservicios](#grupo-de-microservicios)
+   * [Instancias Externas](#instancias-externas)
+   * [Conexión GIT](#conexión-git)
 
 
 ## Información General
