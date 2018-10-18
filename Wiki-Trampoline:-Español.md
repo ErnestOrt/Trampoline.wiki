@@ -100,46 +100,46 @@ Ahora todo está listo para comenzar su grupo, así que vaya a la sección *Inst
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launch_group_form.png)
 
-## External Instances
+## Instancias Externas
 
-Sometimes, you may need to monitor other instance which is not running locally. If that's your case, you can use this features.
+A veces, es posible que deba supervisar otra instancia que no se esté ejecutando localmente. Si ese es tu caso, puedes usar estas características.
 
-Go to *Settings* section and fill *Register External Instance* form.
+Vaya a la sección *Settings* y complete el formulario *Register External Instance*.
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/external_instance_form.png)
 
-You can check all your external instances on the following list:
+Puedes verificar todas sus instancias externas en la siguiente lista:
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/external_instance_list.png)
 
-Now, if you move to *Instances* section and you select it on the *External Instance* form:
+Ahora, si te mueves a la sección *Instances* y la seleccionas en el formulario *External Instance*:
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launch_external_instance_form.png) 
 
-You will be able to add it on *Instances List*, there, as long as will be properly set, you will be able to:
+Podrá agregarlo a la lista de *Instances List*, allí, siempre que se configure correctamente, podrá:
 
-* Check Git info (take a look on ms-examples provided and see gradle and maven plugins used).
-* Check Logs (take a look on ms-examples provided and see spring-boot properties).
-* Check Traces.
-* Check Metrics.
+* Revisar la información de Git (mire los ejemplos de ms proporcionados y vea los *plugins* de Gradle y Maven utilizados).
+* Revisar los registros (eche un vistazo a los ejemplos de ms proporcionados y vea los spring-boot properties).
+* Comprobar *Traces*.
+* Comprobar las métricas.
 
-Notice that you will not be able to kill or restart it, unless they are running under your localhost ip (127.0.0.1).
+Tenga en cuenta que no podrá matarlo o reiniciarlo, a menos que se estén ejecutando bajo su ip local (127.0.0.1).
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launched_instance.png)
 
-## GIT Connection
+## Conexión GIT
 
-If you are not working in an opensource enviroment, you may need to set up Git creed in order to be able to make an intetraction between Tramponline and GIT.
+Si no está trabajando en un entorno de código abierto, es posible que deba configurar las creeds de Git para poder realizar una interacción entre Tramponline y GIT.
 
-To do so, go to *Settings* section and set up Git info on *GIT Settings* form. Notice that you can use HTTP or SSH methods:
+Para hacerlo, vaya a la sección de *Settings* y configure la información Git en el formulario *GIT Settings*. Tenga en cuenta que puede utilizar los métodos HTTP o SSH:
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/git_form.png)
 
-After that you will can go to *Microservices Registered* list:
+Después de eso podrás ir a la lista de *Microservices Registered*:
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms.png)
 
-and click on Github button and Checkout and Pull another branch OR Checkout and Pull another branch and Restart instances.
+y haga clic en el botón Github y haga Checkout y Pull en otra rama O en Checkout y Pull en otra rama y reinicie las instancias.
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/git_detail.png)
 
