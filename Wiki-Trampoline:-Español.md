@@ -23,7 +23,7 @@ Vamos a empezar registrando un microservicio y jugando con él.
 
 ### Registra tu Primer Microservicio
 
-Lo primero que debe hacer para poder registrar su primera instancia es visitar la sección de *Settings*
+Lo primero que debe hacer para poder registrar su primera instancia es visitar la sección de *Settings*.
 
 Si vas a trabajar con Maven como herramienta de compilación, deberás configurar la ubicación de Maven en el formulario de *Maven Settings*.
 
