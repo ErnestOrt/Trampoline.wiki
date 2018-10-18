@@ -128,3 +128,18 @@ Notice that you will not be able to kill or restart it, unless they are running 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launched_instance.png)
 
 ## GIT Connection
+
+If you are not working in an opensource enviroment, you may need to set up Git creed in order to be able to make an intetraction between Tramponline and GIT.
+
+To do so, go to *Settings* section and set up Git info on *GIT Settings* form. Notice that you can use HTTP or SSH methods:
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/git_form.png)
+
+After that you will can go to *Microservices Registered* list:
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms.png)
+
+and click on Github button and Checkout and Pull another branch OR Checkout and Pull another branch and Restart instances.
+
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/git_detail.png)
+
