@@ -1,8 +1,11 @@
 ## Table of Contents
-1. [Overview](#overview).
+1. [Overview](#overview)
 2. [I am a Newbie](#i-am-a-newbie)
    * [Register Your First Microservice](#register-your-first-microservice)
    * [Manage Your First Instance](#manage-your-first-instance)
+3. [Advanced Features](#advanced-features)
+   * [Microservice Groups](#microservice-groups)
+   * [External Instances](#external-instances)
 
 
 ## Overview
@@ -63,3 +66,9 @@ Automatically, the new instance will appear on *Instance List*. After a while, d
 * Kill it.
 
 Well done, now you only need to register as many ms as you may need!
+
+## Advanced Features
+
+Now that you had your fist contact with Trampoline, you can move to advanced features!
+
+### Microservice Groups
