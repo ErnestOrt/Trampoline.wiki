@@ -6,6 +6,7 @@
 3. [Advanced Features](#advanced-features)
    * [Microservice Groups](#microservice-groups)
    * [External Instances](#external-instances)
+   * [GIT Connection](#git-connection)
 
 
 ## Overview
@@ -125,3 +126,5 @@ You will be able to add it on *Instances List*, there, as long as will be proper
 Notice that you will not be able to kill or restart it, unless they are running under your localhost ip (127.0.0.1).
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/launched_instance.png)
+
+## GIT Connection
