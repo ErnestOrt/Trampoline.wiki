@@ -83,7 +83,7 @@ If you go to *Settings* section, you will find a form called *Register Microserv
 
 There you can set a name for your group and select those ms will be included on it. Once you click on *Create Group* button, you will be able to set up launching order and launch delay for each of them.
 
-![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/groups_form_detail.png)
+![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/groups_form_detail2.png)
 
 For instance, you can use these delays to wait for certain service/resource be ready (it could be a cache or a configuration server).
 
