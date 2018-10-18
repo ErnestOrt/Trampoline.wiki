@@ -40,7 +40,7 @@ After selecting an option, and filling the proper form, your microservice will a
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/registered_ms.png)
 
-Using the right buttons, you will be able to: 
+Using those buttons, you will be able to: 
 
 * Copy its information into the File System Registery From, to be able to reduce time on a new registration.
 * Checkout and Pull another branch OR Checkout and Pull another branch and Restart instances.
