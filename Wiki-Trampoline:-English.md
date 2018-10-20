@@ -72,7 +72,7 @@ Well done, now you only need to register as many ms as you may need!
 
 ## Advanced Features
 
-Now that you had your fist contact with Trampoline, you can move to advanced features!
+Now that you had a first contact with Trampoline, you can move on to advanced features!
 
 ### Microservice Groups
 
