@@ -131,7 +131,7 @@ Notice that you will not be able to kill or restart it, unless they are running 
 
 If you are not working in an opensource enviroment, you may need to set up Git creed in order to be able to make an intetraction between Tramponline and GIT.
 
-To do so, go to *Settings* section and set up Git info on *GIT Settings* form. Notice that you can use HTTP or SSH methods:
+To do so, go to *Settings* section and set up Git info on *GIT Settings* form. Notice that you can use HTTPS or SSH methods:
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/git_form.png)
 
