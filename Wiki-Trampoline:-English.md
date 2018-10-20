@@ -19,11 +19,11 @@ The aim is to help during the course of developing an application based on the p
 
 ## I am a Newbie
 
-Let's start registering a microservice an play with it.
+Let's start registering a microservice and play with it.
 
 ### Register Your First Microservice
 
-The first thing you should do to be able to register your first instance is visit *Settings* section.
+The first thing you should do to be able to register your first api is visit *Settings* section.
 
 If you are going to work with Maven as a build tool, you will have to set Maven Location on *Maven Settings* form.
 
