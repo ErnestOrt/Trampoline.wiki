@@ -131,7 +131,7 @@ Tenga en cuenta que no podrá matarlo o reiniciarlo, a menos que se estén ejecu
 
 Si no está trabajando en un entorno de código abierto, es posible que deba configurar las creeds de Git para poder realizar una interacción entre Tramponline y GIT.
 
-Para hacerlo, vaya a la sección de *Settings* y configure la información Git en el formulario *GIT Settings*. Tenga en cuenta que puede utilizar los métodos HTTP o SSH:
+Para hacerlo, vaya a la sección de *Settings* y configure la información Git en el formulario *GIT Settings*. Tenga en cuenta que puede utilizar los métodos HTTPS o SSH:
 
 ![](https://github.com/ErnestOrt/Trampoline/blob/master/docs/wiki/git_form.png)
 
